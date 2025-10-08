@@ -6,9 +6,10 @@ export default function Blogui({ blog }) {
       <div className="container">
         <div className="cont">
           <div className="preveiw">
-            <h2>Logo Logo Logo Logo Logo</h2>
+            <h2>Sustainable Future Insights</h2>
             <p>
-              Liiiiiiyyyyyyyyyyyyyddddddddddddabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+              Articles and research around sustainable agriculture, soil health,
+              and climate-smart farming.
             </p>
           </div>
 
