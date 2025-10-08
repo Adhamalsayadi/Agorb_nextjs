@@ -1,0 +1,433 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  margin-right: 15%;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: 15%;
+  width: auto;
+}
+header {
+  position: relative;
+}
+header .container {
+  border-radius: 30px;
+  display: flex;
+  border: 2px solid rgba(0, 0, 0, 0.064);
+  position: relative;
+  padding-right: 10px;
+}
+header .container .nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+}
+header .container .nav h2 {
+  color: rgb(163, 235, 55);
+  font-weight: 800;
+  cursor: pointer;
+}
+header .container .nav .conact {
+  background-color: rgb(163, 235, 55);
+  color: white;
+  width: 80px;
+  display: flex;
+  border-radius: 5px;
+  min-height: 20px;
+  justify-content: flex-end;
+  height: 30px;
+  font-size: large;
+  gap: 5px;
+  cursor: pointer;
+  align-items: center;
+}
+header .container .nav .conact span {
+  font-size: 15px;
+  border-radius: 50%;
+  background-color: white;
+  text-align: center;
+  color: #777;
+  margin-right: 5px;
+  width: 100%;
+}
+header .container .nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  transition-duration: 0.5s;
+
+  padding: 25px;
+  transition: 0.3s ease;
+}
+.nav ul :hover {
+  transform: translateY(-5px);
+  scale: 1.05;
+}
+/* Content css  */
+.Content .container {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  flex-direction: column;
+}
+.container .cont {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  column-gap: 50px;
+}
+.container .cont .title1 {
+  width: fit-content;
+  height: fit-content;
+  flex: 1;
+}
+.container .cont .text {
+  display: flex;
+  flex-direction: column;
+  font-size: 30px;
+  flex: 1;
+}
+.container .cont .text a {
+  color: rgb(125, 160, 73);
+}
+.container .cont .text a span {
+  color: rgb(125, 160, 73);
+  padding-top: 5px;
+  font-size: 25px;
+}
+.Content .container .circle {
+  display: flex;
+  content: "jjj";
+  color: #777;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.Content .container .circle span {
+  background-color: rgb(214, 215, 212);
+  border-radius: 50%;
+  min-height: 30px;
+  padding: 20px;
+  margin-left: 10px;
+}
+.Content .container .circle .active {
+  background-color: rgb(140, 196, 56);
+}
+.Content .container .image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("/garden.jpg");
+  background-size: cover;
+  width: 100%;
+  border-radius: 10px;
+  min-height: 400px;
+  margin-top: 20px;
+}
+/* cards  */
+.Card .container {
+  display: flex;
+}
+.Card .container .cont {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: flex-start;
+  padding: 10px;
+}
+.Card .container .cont .preveiw {
+  width: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.Card .container .cont .preveiw h2,
+.Card .container .cont .preveiw p {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.Card .container .cont .Cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+.Card .container .cont .Cards .con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.Card .container .cont .Cards .con .image {
+  background-image: url("/garden.jpg");
+  background-size: cover;
+  min-height: 200px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 20px;
+  flex: 1;
+}
+.Card .container .cont .Cards .con .inner-con a {
+  margin-top: 10px;
+  text-align: center;
+}
+.Card .container .cont .Cards .con .inner-con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 10px;
+  flex: 1;
+}
+.Card .container .cont .Cards .con .inner-con a span {
+  color: rgba(255, 255, 255, 0.653);
+  padding: 5px;
+  font-size: 15px;
+  background-color: rgb(125, 160, 73);
+  border-radius: 50%;
+}
+/* about part  */
+.About .container {
+  display: flex;
+}
+.About .container .cont {
+  display: flex;
+  align-content: center;
+  flex-direction: column;
+}
+.About .container .cont .text {
+  display: flex;
+  font-size: 20px;
+  flex-direction: row;
+}
+.About .container .cont .text h2,
+.About .container .cont .text p {
+  flex: 1;
+}
+.About .container .cont .text h2 {
+  color: black;
+  font-size: 30px;
+}
+.About .container .cont .qusitions {
+  display: flex;
+  border-radius: 5px;
+  font-weight: 400;
+  padding: 5px;
+}
+.About .container .cont .qusitions p {
+  flex: 2;
+  line-height: 1.5;
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 50px;
+}
+.About .container .cont .text p {
+  color: #777;
+}
+.About .container .About-cont {
+  display: flex;
+  flex-direction: column;
+}
+.About .container .About-cont .quis {
+  display: flex;
+  border-radius: 5px;
+  font-weight: 400;
+  padding: 5px;
+}
+.About .container .About-cont .quis p {
+  flex: 23;
+  line-height: 1.5;
+  font-size: 20px;
+  font-weight: bold;
+}
+.About .container .About-cont .inner-card {
+  display: flex;
+  justify-content: space-around;
+}
+.About .container .About-cont .inner-card p {
+  flex-wrap: 4;
+}
+.About .container .About-cont .inner-card .image {
+  flex: 1;
+  min-height: 107px;
+  min-width: 155px;
+  margin: 0 10px 10px;
+  padding: 0 20px;
+  border-radius: 5px;
+  background-size: cover;
+  background-image: url(/garden.jpg);
+}
+/* footer part  */
+footer {
+  margin-top: 10px;
+  width: 100%;
+  background-color: rgb(34, 42, 51);
+  padding: 20px;
+}
+
+footer .container .elements {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  align-items: center;
+  padding: 10px;
+  color: #777;
+}
+.elements .ele1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.elements .ele1 h2 {
+  color: rgb(163, 235, 55);
+  font-weight: 800;
+  cursor: pointer;
+}
+.elements .ele1 p {
+  font-size: 20px;
+  line-height: 1.5;
+  color: white;
+}
+.elements .Company {
+  flex: 1;
+  margin-left: 5px;
+}
+.elements .Company h2 {
+  color: white;
+}
+.elements .Company ul {
+  display: flex;
+  flex-direction: column;
+}
+.Company ul li {
+  list-style: none;
+}
+.elements .support {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.elements .support h2 {
+  color: white;
+}
+.elements .support ul {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+}
+.elements .support ul li {
+  list-style: none;
+}
+.elements .newsletter {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.elements .newsletter h2 {
+  color: white;
+}
+.elements .newsletter input {
+  color: white;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+}
+.elements .newsletter .socail {
+  color: aliceblue;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.elements .newsletter .socail span {
+  cursor: pointer;
+  color: white;
+}
+footer hr {
+  height: 1px;
+}
+.container .copy {
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  position: relative;
+  padding: 5px;
+  font-size: medium;
+}
+.container .copy p {
+  text-align: left;
+  position: absolute;
+  left: 0px;
+}
+.container .copy span {
+  text-align: right;
+  position: absolute;
+  right: 0px;
+}
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* responsive  */
+.responsive {
+  display: none;
+}
+@media (max-width: 990px) {
+  header .container .nav ul,
+  header .container .nav .conact {
+    display: none;
+  }
+  header .container {
+    border: none;
+  }
+  .head {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border: none;
+  }
+  .head .responsive {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .head .responsive ul {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+
+    top: 20px;
+  }
+  .head .responsive ul a {
+    border-bottom: 1px solid beige;
+    padding: 5px;
+    margin: 5px;
+    color: black;
+  }
+  .responsive ul :hover {
+    transform: translateY(-5px);
+    scale: 1.05;
+  }
+  .Content {
+    display: none;
+  }
+}
